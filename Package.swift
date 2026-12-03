@@ -22,7 +22,7 @@ let package = Package(
             dependencies: [
                 .product(name: "AmazonPublisherServicesSDK", package: "swift-package-manager-amazon-aps"),
                 .target(name: "BlueStackAmazonPublisherServicesAdapter", condition: .when(platforms: [.iOS])),
-                .product(name: "BlueStackSDK", package: "BlueStack-Bidding-Adapter", condition: .when(platforms: [.iOS]))
+                .product(name: "BlueStackSDK", package: "BlueStackSDK", condition: .when(platforms: [.iOS]))
             ],
             path: "BlueStackAmazonPublisherServicesAdapterWrapper"
         ),
