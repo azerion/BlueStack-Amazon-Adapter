@@ -2,10 +2,10 @@ Pod::Spec.new do |s|
 
 s.authors = 'Azerion'
 s.name = 'BlueStackAmazonPublisherServicesAdapter'
-s.version = '6.1.0'
+s.version = '6.2.0'
 s.static_framework = true
 s.license = 'MIT'
-s.platform = :ios, '13.0'
+s.platform = :ios, '15.0'
 s.summary = 'BlueStack AmazonPublisherServices mediation adapter'
 s.homepage = "https://developers.bluestack.app/"
 s.swift_version = '5'
@@ -13,9 +13,9 @@ s.swift_version = '5'
 s.source = { :git => 'https://github.com/azerion/BlueStack-Amazon-Adapter.git', :tag => "#{s.version}" }
 s.documentation_url = 'https://developers.bluestack.app/ios/mediation/primairy/supported-networks#amazon-in-app-bidding'
 s.vendored_frameworks = "BlueStackAmazonPublisherServicesAdapter.xcframework"
-s.ios.deployment_target = '13.0'
+s.ios.deployment_target = '15.0'
 
-s.dependency 'BlueStackBiddingAdapter', '6.1.0'
+s.dependency 'BlueStack-SDK', '>=6.2.0', '< 6.3.0'
 s.dependency 'AmazonPublisherServicesSDK', '5.6.6'
 
 s.pod_target_xcconfig =

@@ -4,33 +4,206 @@
 <dict>
 	<key>files</key>
 	<dict>
+		<key>Headers/BlueStackAmazonPublisherServicesAdapter-Swift.h</key>
+		<data>
+		Lfon3NjnVG+Nr4qoCqCzU67AS2w=
+		</data>
 		<key>Headers/BlueStackAmazonPublisherServicesAdapter.h</key>
 		<data>
 		bsB0gzY3s/FZa4SyWbtaP3k/HnQ=
 		</data>
 		<key>Info.plist</key>
 		<data>
-		FAza3NVH282LO8nSexDfh+m7v6s=
+		4PSoIzocL3OE5ewYouanmpDu1RY=
+		</data>
+		<key>Modules/BlueStackAmazonPublisherServicesAdapter.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
+		<data>
+		Z78CgfQUD+Qwcqxo+/dv0ZApng8=
+		</data>
+		<key>Modules/BlueStackAmazonPublisherServicesAdapter.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
+		<data>
+		73FZbK4BZkLjFyDN8lOCRSozr6c=
+		</data>
+		<key>Modules/BlueStackAmazonPublisherServicesAdapter.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
+		<data>
+		Na59ZIEHbjhac0janmKgFxRqLps=
+		</data>
+		<key>Modules/BlueStackAmazonPublisherServicesAdapter.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
+		<data>
+		73FZbK4BZkLjFyDN8lOCRSozr6c=
+		</data>
+		<key>Modules/BlueStackAmazonPublisherServicesAdapter.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
+		<data>
+		fwEgxc1R4/aRA9imFrEO68r61mM=
+		</data>
+		<key>Modules/BlueStackAmazonPublisherServicesAdapter.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
+		<data>
+		Z78CgfQUD+Qwcqxo+/dv0ZApng8=
+		</data>
+		<key>Modules/BlueStackAmazonPublisherServicesAdapter.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
+		<data>
+		nikmLd6WAVD4154XovHakwMrLVk=
+		</data>
+		<key>Modules/BlueStackAmazonPublisherServicesAdapter.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
+		<data>
+		owLaZcNCm8whZxhf9S2Mc3kGXOg=
+		</data>
+		<key>Modules/BlueStackAmazonPublisherServicesAdapter.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
+		<data>
+		nikmLd6WAVD4154XovHakwMrLVk=
+		</data>
+		<key>Modules/BlueStackAmazonPublisherServicesAdapter.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
+		<data>
+		u/l31HvTPSQxr+MhwVwXvt9RgUA=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
-		XHAtQw2SROvE2IHDtrwgk8QC1O0=
+		5UqiB6xlHqq0o2ToCY9I9yh4cPM=
 		</data>
 	</dict>
 	<key>files2</key>
 	<dict>
+		<key>Headers/BlueStackAmazonPublisherServicesAdapter-Swift.h</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			Lfon3NjnVG+Nr4qoCqCzU67AS2w=
+			</data>
+			<key>hash2</key>
+			<data>
+			9CLTbDr932+GRzSY2aXngyTq4GGO4sFUf29Zv5oFgKg=
+			</data>
+		</dict>
 		<key>Headers/BlueStackAmazonPublisherServicesAdapter.h</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			bsB0gzY3s/FZa4SyWbtaP3k/HnQ=
+			</data>
 			<key>hash2</key>
 			<data>
 			Xq7y5ZF9441hnkyGg3WtRz/p6l+sEW6iX/66mWJc8zQ=
 			</data>
 		</dict>
-		<key>Modules/module.modulemap</key>
+		<key>Modules/BlueStackAmazonPublisherServicesAdapter.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			Z78CgfQUD+Qwcqxo+/dv0ZApng8=
+			</data>
 			<key>hash2</key>
 			<data>
-			mSuys6SWMi69Mc5aPorwrfjyUpwJAQ9zYnUWpuru030=
+			iojNcuTHk1RfdpEEn+JpjEeX1c3mtYu6Y1WYX+CX/Tg=
+			</data>
+		</dict>
+		<key>Modules/BlueStackAmazonPublisherServicesAdapter.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			73FZbK4BZkLjFyDN8lOCRSozr6c=
+			</data>
+			<key>hash2</key>
+			<data>
+			nWkJ31OkjUFRFyThMunblQXiWcYP7wyVpbtKydsnQH0=
+			</data>
+		</dict>
+		<key>Modules/BlueStackAmazonPublisherServicesAdapter.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			Na59ZIEHbjhac0janmKgFxRqLps=
+			</data>
+			<key>hash2</key>
+			<data>
+			tPgGlhIBJu/dxILkVRECxQpt0/5HUCdx4HwCbyhzaGo=
+			</data>
+		</dict>
+		<key>Modules/BlueStackAmazonPublisherServicesAdapter.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			73FZbK4BZkLjFyDN8lOCRSozr6c=
+			</data>
+			<key>hash2</key>
+			<data>
+			nWkJ31OkjUFRFyThMunblQXiWcYP7wyVpbtKydsnQH0=
+			</data>
+		</dict>
+		<key>Modules/BlueStackAmazonPublisherServicesAdapter.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			fwEgxc1R4/aRA9imFrEO68r61mM=
+			</data>
+			<key>hash2</key>
+			<data>
+			Yaq6AEuoEbnxTmk8qPouo1wtkQr0qnabJkc9Fz4nzg0=
+			</data>
+		</dict>
+		<key>Modules/BlueStackAmazonPublisherServicesAdapter.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			Z78CgfQUD+Qwcqxo+/dv0ZApng8=
+			</data>
+			<key>hash2</key>
+			<data>
+			iojNcuTHk1RfdpEEn+JpjEeX1c3mtYu6Y1WYX+CX/Tg=
+			</data>
+		</dict>
+		<key>Modules/BlueStackAmazonPublisherServicesAdapter.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			nikmLd6WAVD4154XovHakwMrLVk=
+			</data>
+			<key>hash2</key>
+			<data>
+			kPkQ2zvxpdTMfHehFJYcXX2NUMKnFAdz5+CMQHBzwuY=
+			</data>
+		</dict>
+		<key>Modules/BlueStackAmazonPublisherServicesAdapter.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			owLaZcNCm8whZxhf9S2Mc3kGXOg=
+			</data>
+			<key>hash2</key>
+			<data>
+			8xmDNPu3sKWpxDInkivwRORdNKI8RZZV+Ug8SiQBufQ=
+			</data>
+		</dict>
+		<key>Modules/BlueStackAmazonPublisherServicesAdapter.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			nikmLd6WAVD4154XovHakwMrLVk=
+			</data>
+			<key>hash2</key>
+			<data>
+			kPkQ2zvxpdTMfHehFJYcXX2NUMKnFAdz5+CMQHBzwuY=
+			</data>
+		</dict>
+		<key>Modules/BlueStackAmazonPublisherServicesAdapter.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			u/l31HvTPSQxr+MhwVwXvt9RgUA=
+			</data>
+			<key>hash2</key>
+			<data>
+			Qvd+WmrqS2Kg+GxLPV/hK9wTRQPz5kIMQxwOjdiHMkM=
+			</data>
+		</dict>
+		<key>Modules/module.modulemap</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			5UqiB6xlHqq0o2ToCY9I9yh4cPM=
+			</data>
+			<key>hash2</key>
+			<data>
+			d7qWjpHY0slwT+5g/5wUeQSp2BBqvDPHxs4107CMK+c=
 			</data>
 		</dict>
 	</dict>
